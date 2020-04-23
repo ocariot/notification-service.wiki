@@ -4,7 +4,7 @@ Return pending notifications that could not have been delivered to users
 
 ### URL
 
-> DELETE  [https://localhost:10001/v1/notifications/pendingnotification/{id}](https://localhost:10001/v1/notifications/pendingnotification/%7Bid%7D)
+> GET  [https://localhost:10001/v1/notifications/pendingnotification/{id}](https://localhost:10001/v1/notifications/pendingnotification/%7Bid%7D)
 
 ### Parameters
 
