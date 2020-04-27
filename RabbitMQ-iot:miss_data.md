@@ -19,7 +19,7 @@ Deliver a notification to all of a school informing that a device did not upload
 ```
 {
     "event_name": "SendNotificationEvent",
-    "notification"{
+    "notification":{
           "notification_type":"iot:miss_data",
           "institution_id":"5e7b732d17e05b00122f29bd",
           "days_since":7,
