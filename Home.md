@@ -8,3 +8,7 @@ This documentation describes all possible responses for all routes available on 
 
 The Notification Service uses Firebase Cloud Messages to deliver notification to different client apps. For it to work its necessary to have a Firebase project.
 Firebase tokens are required to be able to send a notification to a specific device. 
+
+The REST API methods are intended to be used by client apps, mainly to save and delete the Firebase Tokens, but also to get any notifications that are pending delivering.
+
+The methods available throw RabbitMQ are intended for other Microservices, in order to request notifications to be sent.
