@@ -4,7 +4,7 @@ Delete a Firebase token to a corresponding user id.
 
 ### URL
 
-> POST  [https://localhost:10001/v1/notifications/deletetoken/{id}](/v1/notifications/deletetoken/%7Bid%7D)
+> PATCH  [https://localhost:10001/v1/notifications/deletetoken/{id}](/v1/notifications/deletetoken/%7Bid%7D)
 
 ### Parameters
 
