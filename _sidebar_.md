@@ -1,7 +1,7 @@
   * [Home](https://github.com/ocariot/notification-service/wiki)
   * RESTful API
     * [POST user token](https://github.com/ocariot/notification-service/wiki/POST-user-token)
-    * [POST delete user token](https://github.com/ocariot/notification-service/wiki/DELETE-user-token)
+    * [PATCH delete user token](https://github.com/ocariot/notification-service/wiki/DELETE-user-token)
     * [GET pending notifications](https://github.com/ocariot/notification-service/wiki/GET-pending-notification)
   * Message Broker
     * [mission:new](https://github.com/ocariot/notification-service/wiki/RabbitMQ-mission:new)
