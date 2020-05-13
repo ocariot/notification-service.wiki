@@ -35,5 +35,16 @@ Allowed values for `type` are `children`, `family` and `educator`.
 
 `400` Type of user can only be one of children, family or educator
 
-`200` User saved or updated
+`200` 
+```
+{
+    "id": "5ea6d9174e034e0019f1a428",
+    "tokens": [
+        "cC49jMQHsi8:APA91bGKwJtD0cTH563UCNRsPdwPLphuMlvrMx1-q-d-HPGSGO5oSw6uRMfS_C6fyH73iUYNWT1HzXifaTIKw7qElbIcRSu0JRG97PvRtuO4FegPBfb6ZCPhWaUKeoRCJkutpcUpIojE"
+    ],
+    "lang": "es",
+    "type": "children",
+    "lastLogin": "2020-05-13T12:14:37.923+0000"
+}
+```
 
