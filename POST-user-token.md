@@ -35,7 +35,7 @@ Allowed values for `type` are `children`, `family` and `educator`.
     "description": "No lang found in the message body",
     "message": "MISSING PARAMETERS"
 }
-``
+```
 
 `400`
 ```
@@ -56,7 +56,7 @@ Allowed values for `type` are `children`, `family` and `educator`.
     "description": "Type of user not defined",
     "message": "MISSING PARAMETERS"
 }
-``
+```
 
 `400` 
 ```
