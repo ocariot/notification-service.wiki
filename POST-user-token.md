@@ -27,13 +27,46 @@ Allowed values for `type` are `children`, `family` and `educator`.
 
 ### Responses
 
-`400` No lang found in the message body
+`400`
+```
+{
+    "redirect_link": "/user/{id}",
+    "code": 400,
+    "description": "No lang found in the message body",
+    "message": "MISSING PARAMETERS"
+}
+``
 
-`400` Only English(en), Spanish(es), Portuguese(pt), Greek(el) languages supported
+`400`
+```
+{
+    "redirect_link": "/user/{id}",
+    "code": 400,
+    "description": "Only English(en), Spanish(es), Portuguese(pt), Greek(el) languages supported",
+    "message": "WRONG PARAMETERS"
+}
+```
 
-`400` Type of user not defined
+`400` 
 
-`400` Type of user can only be one of children, family or educator
+```
+{
+    "redirect_link": "/user/{id}",
+    "code": 400,
+    "description": "Type of user not defined",
+    "message": "MISSING PARAMETERS"
+}
+``
+
+`400` 
+```
+{
+    "redirect_link": "/user/{id}",
+    "code": 400,
+    "description": "Type of user can only be one of children, family or educator",
+    "message": "WRONG PARAMETERS"
+}
+```
 
 `200` 
 ```
