@@ -19,7 +19,7 @@ Deliver a notification to parents and teacher of a children that does not upload
 ```
 {
     "event_name": "SendNotificationEvent",
-    "notification"{
+    "notification":{
           "notification_type":"monitoring:miss_child_data",
           "id":"5e7b732d17e05b00122f29bd",
           "days_since":7
