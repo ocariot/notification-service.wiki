@@ -19,7 +19,7 @@ Sends a notification to the user informing that a mission was completed.
 ```
 {
     "event_name": "SendNotificationEvent",
-    "notification"{
+    "notification":{
           "notification_type":"mission:done",
           "id":"5e7b732d17e05b00122f29bd"
     }   
